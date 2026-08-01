@@ -1,12 +1,249 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Vusanani Naledi.L Mudau — Player Profile</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&family=Press+Start+2P&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <link rel="stylesheet" href="style.css">
+ 
+<!-- ambient background -->
+<div class="bg-grid"></div>
+<div class="bg-glow bg-glow--pink"></div>
+<div class="bg-glow bg-glow--blue"></div>
+ 
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <a href="#hero" class="nav__logo">N.M<span class="nav__logo-dot">_</span></a>
+  <button class="nav__toggle" id="navToggle" aria-label="Open menu">☰</button>
+  <ul class="nav__links" id="navLinks">
+    <li><a href="#about">Bio</a></li>
+    <li><a href="#stats">Stats</a></li>
+    <li><a href="#quests">Quest Log</a></li>
+    <li><a href="#guilds">Guilds</a></li>
+    <li><a href="#contact" class="nav__cta">Recruit Me</a></li>
+  </ul>
+</nav>
+ 
+<!-- HERO / CHARACTER SELECT -->
+<header class="hero" id="hero">
+  <div class="hero__inner">
+    <div class="hero__badge fade-up">PLAYER PROFILE // ONLINE</div>
+ 
+    <div class="hero__card fade-up">
+      <div class="hero__frame">
+        <div class="hero__screen">
+          <div class="hero__scanlines"></div>
+          <svg class="hero__avatar" viewBox="0 0 192 192" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+            <rect x="48" y="0" width="12" height="12" fill="#ff4fa3"/><rect x="60" y="0" width="12" height="12" fill="#ff4fa3"/><rect x="72" y="0" width="12" height="12" fill="#ff4fa3"/><rect x="108" y="0" width="12" height="12" fill="#ff4fa3"/><rect x="120" y="0" width="12" height="12" fill="#ff4fa3"/><rect x="132" y="0" width="12" height="12" fill="#ff4fa3"/>
+            <rect x="36" y="12" width="12" height="12" fill="#ff4fa3"/><rect x="48" y="12" width="12" height="12" fill="#ff4fa3"/><rect x="60" y="12" width="12" height="12" fill="#ff4fa3"/><rect x="72" y="12" width="12" height="12" fill="#ff4fa3"/><rect x="84" y="12" width="12" height="12" fill="#ff4fa3"/><rect x="96" y="12" width="12" height="12" fill="#ff4fa3"/><rect x="108" y="12" width="12" height="12" fill="#ff4fa3"/><rect x="120" y="12" width="12" height="12" fill="#ff4fa3"/><rect x="132" y="12" width="12" height="12" fill="#ff4fa3"/><rect x="144" y="12" width="12" height="12" fill="#ff4fa3"/>
+            <rect x="24" y="24" width="12" height="12" fill="#ff4fa3"/><rect x="36" y="24" width="12" height="12" fill="#ff4fa3"/><rect x="48" y="24" width="12" height="12" fill="#ff4fa3"/><rect x="60" y="24" width="12" height="12" fill="#ff4fa3"/><rect x="72" y="24" width="12" height="12" fill="#ff4fa3"/><rect x="84" y="24" width="12" height="12" fill="#ff4fa3"/><rect x="96" y="24" width="12" height="12" fill="#ff4fa3"/><rect x="108" y="24" width="12" height="12" fill="#ff4fa3"/><rect x="120" y="24" width="12" height="12" fill="#ff4fa3"/><rect x="132" y="24" width="12" height="12" fill="#ff4fa3"/><rect x="144" y="24" width="12" height="12" fill="#ff4fa3"/><rect x="156" y="24" width="12" height="12" fill="#ff4fa3"/>
+            <rect x="0" y="36" width="12" height="12" fill="#ff4fa3"/><rect x="12" y="36" width="12" height="12" fill="#ff4fa3"/><rect x="24" y="36" width="12" height="12" fill="#ff4fa3"/><rect x="36" y="36" width="12" height="12" fill="#ffe0c2"/><rect x="48" y="36" width="12" height="12" fill="#ffe0c2"/><rect x="60" y="36" width="12" height="12" fill="#ffe0c2"/><rect x="72" y="36" width="12" height="12" fill="#ffe0c2"/><rect x="84" y="36" width="12" height="12" fill="#ffe0c2"/><rect x="96" y="36" width="12" height="12" fill="#ffe0c2"/><rect x="108" y="36" width="12" height="12" fill="#ffe0c2"/><rect x="120" y="36" width="12" height="12" fill="#ffe0c2"/><rect x="132" y="36" width="12" height="12" fill="#ffe0c2"/><rect x="144" y="36" width="12" height="12" fill="#ffe0c2"/><rect x="156" y="36" width="12" height="12" fill="#ff4fa3"/><rect x="168" y="36" width="12" height="12" fill="#ff4fa3"/><rect x="180" y="36" width="12" height="12" fill="#ff4fa3"/>
+            <rect x="0" y="48" width="12" height="12" fill="#ff4fa3"/><rect x="12" y="48" width="12" height="12" fill="#ff4fa3"/><rect x="36" y="48" width="12" height="12" fill="#ffe0c2"/><rect x="48" y="48" width="12" height="12" fill="#ffe0c2"/><rect x="60" y="48" width="12" height="12" fill="#ffe0c2"/><rect x="72" y="48" width="12" height="12" fill="#ffe0c2"/><rect x="84" y="48" width="12" height="12" fill="#ffe0c2"/><rect x="96" y="48" width="12" height="12" fill="#ffe0c2"/><rect x="108" y="48" width="12" height="12" fill="#ffe0c2"/><rect x="120" y="48" width="12" height="12" fill="#ffe0c2"/><rect x="132" y="48" width="12" height="12" fill="#ffe0c2"/><rect x="144" y="48" width="12" height="12" fill="#ffe0c2"/><rect x="168" y="48" width="12" height="12" fill="#ff4fa3"/><rect x="180" y="48" width="12" height="12" fill="#ff4fa3"/>
+            <rect x="0" y="60" width="12" height="12" fill="#ff4fa3"/><rect x="36" y="60" width="12" height="12" fill="#ffe0c2"/><rect x="48" y="60" width="12" height="12" fill="#4fd6ff"/><rect x="60" y="60" width="12" height="12" fill="#ffe0c2"/><rect x="72" y="60" width="12" height="12" fill="#ffe0c2"/><rect x="84" y="60" width="12" height="12" fill="#ffe0c2"/><rect x="96" y="60" width="12" height="12" fill="#ffe0c2"/><rect x="108" y="60" width="12" height="12" fill="#ffe0c2"/><rect x="120" y="60" width="12" height="12" fill="#ffe0c2"/><rect x="132" y="60" width="12" height="12" fill="#4fd6ff"/><rect x="144" y="60" width="12" height="12" fill="#ffe0c2"/><rect x="180" y="60" width="12" height="12" fill="#ff4fa3"/>
+            <rect x="0" y="72" width="12" height="12" fill="#ff4fa3"/><rect x="36" y="72" width="12" height="12" fill="#ffe0c2"/><rect x="48" y="72" width="12" height="12" fill="#4fd6ff"/><rect x="60" y="72" width="12" height="12" fill="#2b2140"/><rect x="72" y="72" width="12" height="12" fill="#ffe0c2"/><rect x="84" y="72" width="12" height="12" fill="#ffe0c2"/><rect x="96" y="72" width="12" height="12" fill="#ffe0c2"/><rect x="108" y="72" width="12" height="12" fill="#ffe0c2"/><rect x="120" y="72" width="12" height="12" fill="#2b2140"/><rect x="132" y="72" width="12" height="12" fill="#4fd6ff"/><rect x="144" y="72" width="12" height="12" fill="#ffe0c2"/><rect x="180" y="72" width="12" height="12" fill="#ff4fa3"/>
+            <rect x="0" y="84" width="12" height="12" fill="#ff4fa3"/><rect x="36" y="84" width="12" height="12" fill="#ffe0c2"/><rect x="48" y="84" width="12" height="12" fill="#ffaed1"/><rect x="60" y="84" width="12" height="12" fill="#ffe0c2"/><rect x="72" y="84" width="12" height="12" fill="#ffe0c2"/><rect x="84" y="84" width="12" height="12" fill="#ffe0c2"/><rect x="96" y="84" width="12" height="12" fill="#ffe0c2"/><rect x="108" y="84" width="12" height="12" fill="#ffe0c2"/><rect x="120" y="84" width="12" height="12" fill="#ffe0c2"/><rect x="132" y="84" width="12" height="12" fill="#ffaed1"/><rect x="144" y="84" width="12" height="12" fill="#ffe0c2"/><rect x="180" y="84" width="12" height="12" fill="#ff4fa3"/>
+            <rect x="0" y="96" width="12" height="12" fill="#ff4fa3"/><rect x="48" y="96" width="12" height="12" fill="#ffe0c2"/><rect x="60" y="96" width="12" height="12" fill="#ffe0c2"/><rect x="72" y="96" width="12" height="12" fill="#ffe0c2"/><rect x="84" y="96" width="12" height="12" fill="#ffe0c2"/><rect x="96" y="96" width="12" height="12" fill="#ffe0c2"/><rect x="108" y="96" width="12" height="12" fill="#ffe0c2"/><rect x="120" y="96" width="12" height="12" fill="#ffe0c2"/><rect x="132" y="96" width="12" height="12" fill="#ffe0c2"/><rect x="180" y="96" width="12" height="12" fill="#ff4fa3"/>
+            <rect x="0" y="108" width="12" height="12" fill="#ff4fa3"/><rect x="48" y="108" width="12" height="12" fill="#c96b8f"/><rect x="60" y="108" width="12" height="12" fill="#ffe0c2"/><rect x="72" y="108" width="12" height="12" fill="#ffe0c2"/><rect x="84" y="108" width="12" height="12" fill="#ffe0c2"/><rect x="96" y="108" width="12" height="12" fill="#ffe0c2"/><rect x="108" y="108" width="12" height="12" fill="#ffe0c2"/><rect x="120" y="108" width="12" height="12" fill="#ffe0c2"/><rect x="132" y="108" width="12" height="12" fill="#c96b8f"/><rect x="180" y="108" width="12" height="12" fill="#ff4fa3"/>
+            <rect x="0" y="120" width="12" height="12" fill="#ff4fa3"/><rect x="12" y="120" width="12" height="12" fill="#ff4fa3"/><rect x="48" y="120" width="12" height="12" fill="#ffe0c2"/><rect x="60" y="120" width="12" height="12" fill="#ffe0c2"/><rect x="72" y="120" width="12" height="12" fill="#ffe0c2"/><rect x="84" y="120" width="12" height="12" fill="#ffe0c2"/><rect x="96" y="120" width="12" height="12" fill="#ffe0c2"/><rect x="108" y="120" width="12" height="12" fill="#ffe0c2"/><rect x="120" y="120" width="12" height="12" fill="#ffe0c2"/><rect x="132" y="120" width="12" height="12" fill="#ffe0c2"/><rect x="168" y="120" width="12" height="12" fill="#ff4fa3"/><rect x="180" y="120" width="12" height="12" fill="#ff4fa3"/>
+            <rect x="0" y="132" width="12" height="12" fill="#ff4fa3"/><rect x="12" y="132" width="12" height="12" fill="#ff4fa3"/><rect x="36" y="132" width="12" height="12" fill="#ffe0c2"/><rect x="48" y="132" width="12" height="12" fill="#ffe0c2"/><rect x="60" y="132" width="12" height="12" fill="#ffe0c2"/><rect x="72" y="132" width="12" height="12" fill="#ffe0c2"/><rect x="84" y="132" width="12" height="12" fill="#ffe0c2"/><rect x="96" y="132" width="12" height="12" fill="#ffe0c2"/><rect x="108" y="132" width="12" height="12" fill="#ffe0c2"/><rect x="120" y="132" width="12" height="12" fill="#ffe0c2"/><rect x="132" y="132" width="12" height="12" fill="#ffe0c2"/><rect x="144" y="132" width="12" height="12" fill="#ffe0c2"/><rect x="168" y="132" width="12" height="12" fill="#ff4fa3"/><rect x="180" y="132" width="12" height="12" fill="#ff4fa3"/>
+            <rect x="0" y="144" width="12" height="12" fill="#ff4fa3"/><rect x="12" y="144" width="12" height="12" fill="#ff4fa3"/><rect x="24" y="144" width="12" height="12" fill="#ffe0c2"/><rect x="36" y="144" width="12" height="12" fill="#ffe0c2"/><rect x="48" y="144" width="12" height="12" fill="#ffe0c2"/><rect x="60" y="144" width="12" height="12" fill="#ffe0c2"/><rect x="72" y="144" width="12" height="12" fill="#ffe0c2"/><rect x="108" y="144" width="12" height="12" fill="#ffe0c2"/><rect x="120" y="144" width="12" height="12" fill="#ffe0c2"/><rect x="132" y="144" width="12" height="12" fill="#ffe0c2"/><rect x="144" y="144" width="12" height="12" fill="#ffe0c2"/><rect x="156" y="144" width="12" height="12" fill="#ffe0c2"/><rect x="168" y="144" width="12" height="12" fill="#ff4fa3"/><rect x="180" y="144" width="12" height="12" fill="#ff4fa3"/>
+            <rect x="12" y="156" width="12" height="12" fill="#ff4fa3"/><rect x="24" y="156" width="12" height="12" fill="#ff4fa3"/><rect x="36" y="156" width="12" height="12" fill="#ffe0c2"/><rect x="48" y="156" width="12" height="12" fill="#ffe0c2"/><rect x="60" y="156" width="12" height="12" fill="#ffe0c2"/><rect x="120" y="156" width="12" height="12" fill="#ffe0c2"/><rect x="132" y="156" width="12" height="12" fill="#ffe0c2"/><rect x="144" y="156" width="12" height="12" fill="#ffe0c2"/><rect x="156" y="156" width="12" height="12" fill="#ff4fa3"/><rect x="168" y="156" width="12" height="12" fill="#ff4fa3"/>
+            <rect x="24" y="168" width="12" height="12" fill="#ff4fa3"/><rect x="36" y="168" width="12" height="12" fill="#ff4fa3"/><rect x="48" y="168" width="12" height="12" fill="#ffe0c2"/><rect x="132" y="168" width="12" height="12" fill="#ffe0c2"/><rect x="144" y="168" width="12" height="12" fill="#ff4fa3"/><rect x="156" y="168" width="12" height="12" fill="#ff4fa3"/>
+            <rect x="36" y="180" width="12" height="12" fill="#ff4fa3"/><rect x="48" y="180" width="12" height="12" fill="#ff4fa3"/><rect x="132" y="180" width="12" height="12" fill="#ff4fa3"/><rect x="144" y="180" width="12" height="12" fill="#ff4fa3"/>
+          </svg>
+        </div>
+        <div class="hero__level">LV. 20</div>
+      </div>
+ 
+      <div class="hero__info">
+        <p class="eyebrow">Class Selected</p>
+        <h1 class="hero__name">Vusanani Naledi.L&nbsp;Mudau</h1>
+        <p class="hero__class">Developer&nbsp;·&nbsp;Entrepreneur&nbsp;·&nbsp;Advocate&nbsp;·&nbsp;Public Speaker</p>
+        <p class="hero__tagline">2nd-year IT (App Development) student at Durban University of Technology. Builder of things, leader of teams, chaser of big rooms and bigger ideas.</p>
+ 
+        <div class="hero__stats">
+          <div class="stat">
+            <div class="stat__label"><span>Tech</span><span>82</span></div>
+            <div class="stat__bar"><div class="stat__fill" data-fill="82" style="--bar-color: var(--blue)"></div></div>
+          </div>
+          <div class="stat">
+            <div class="stat__label"><span>Leadership</span><span>90</span></div>
+            <div class="stat__bar"><div class="stat__fill" data-fill="90" style="--bar-color: var(--pink)"></div></div>
+          </div>
+          <div class="stat">
+            <div class="stat__label"><span>Communication</span><span>88</span></div>
+            <div class="stat__bar"><div class="stat__fill" data-fill="88" style="--bar-color: var(--gold)"></div></div>
+          </div>
+        </div>
+ 
+        <div class="hero__links">
+          <a class="iconlink" href="https://www.instagram.com/na_ledi.mudau" target="_blank" rel="noopener">Instagram</a>
+          <a class="iconlink" href="https://www.linkedin.com/in/vusananimudau" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="iconlink iconlink--solid" href="#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero__scroll">SCROLL ▾</div>
+</header>
+ 
+<main>
+ 
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <p class="eyebrow center">Character Bio</p>
+    <h2 class="section__title center">Who is Naledi?</h2>
+    <div class="bio-grid">
+      <div class="bio-card fade-up">
+        <h3>Origin Story</h3>
+        <p>Finished matric in 2023 and headed straight into tech... now in her 2nd year of IT (App Development) at DUT. Somewhere between lectures, competitions and committee meetings, she's built a reputation as someone who shows up prepared and leaves an impression.</p>
+      </div>
+      <div class="bio-card fade-up">
+        <h3>Languages Unlocked</h3>
+        <p>Multilingual and advanced across multiple South African languages, currently levelling up in Russian through a university programme. Communication is her superpower — on stage, in a DM, or in a room full of strangers.</p>
+      </div>
+      <div class="bio-card fade-up">
+        <h3>The Ambition</h3>
+        <p>Aspiring developer, entrepreneur, cybersecurity student-in-progress, and yes, an aspiring public figure too. Naledi isn't choosing one lane; she's building the skill tree for all of them at once.</p>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- STATS / SKILLS -->
+  <section class="section section--alt" id="stats">
+    <p class="eyebrow center">Skill Tree</p>
+    <h2 class="section__title center">Abilities &amp; Talents</h2>
+    <div class="skill-grid">
+      <div class="skill-card fade-up">
+        <span class="skill-card__icon">💻</span>
+        <h3>App Development</h3>
+        <p>Studying IT (App Dev) at DUT, building toward full-stack, product-minded development.</p>
+      </div>
+      <div class="skill-card fade-up">
+        <span class="skill-card__icon">🌐</span>
+        <h3>Networking (Cisco)</h3>
+        <p>Holds multiple CISCO certifications, with networking fundamentals as a growing specialty.</p>
+      </div>
+      <div class="skill-card fade-up">
+        <span class="skill-card__icon">🛡️</span>
+        <h3>Cybersecurity (in training)</h3>
+        <p>Actively working to expand into cybersecurity as the next skill on the tree.</p>
+      </div>
+      <div class="skill-card fade-up">
+        <span class="skill-card__icon">🗣️</span>
+        <h3>Public Speaking</h3>
+        <p>Won her high school's English speaking contest, representing her school on stage and taking the win.</p>
+      </div>
+      <div class="skill-card fade-up">
+        <span class="skill-card__icon">📱</span>
+        <h3>Social Media &amp; Chat Moderation</h3>
+        <p>Managed DMs and chats professionally for a modelling management company, comms under pressure, at scale.</p>
+      </div>
+      <div class="skill-card fade-up">
+        <span class="skill-card__icon">🌍</span>
+        <h3>Advocacy</h3>
+        <p>Passionate advocate for human rights, using her platform and voice to speak up on issues that matter.</p>
+      </div>
+    </div>
+    <p class="section__note center" style="margin-top: 40px;">Full CISCO and ALX Africa certifications are listed and verified on <a href="https://www.linkedin.com/in/vusananimudau" target="_blank" rel="noopener" style="color: var(--pink-soft); text-decoration: underline;">LinkedIn</a>.</p>
+  </section>
+ 
+  <!-- QUEST LOG / ACHIEVEMENTS -->
+  <section class="section" id="quests">
+    <p class="eyebrow center">Quest Log</p>
+    <h2 class="section__title center">Achievements Unlocked</h2>
+    <div class="quest-list">
+      <div class="quest fade-up">
+        <div class="quest__tag">ACHIEVEMENT</div>
+        <h3>ALX Africa Alumni</h3>
+        <p>Completed the ALX Africa programme and holds a Virtual Assistant (VA) certificate.</p>
+      </div>
+      <div class="quest fade-up">
+        <div class="quest__tag">ACHIEVEMENT</div>
+        <h3>Miss Teen World SA — Semi-Finalist, 2024</h3>
+        <p>Reached the semi-finals, competing on a national stage and holding her own.</p>
+      </div>
+      <div class="quest fade-up">
+        <div class="quest__tag">ACHIEVEMENT</div>
+        <h3>Talent Agency Scout</h3>
+        <p>Auditioned and was accepted into a talent agency, a chapter that closed when varsity began.</p>
+      </div>
+      <div class="quest fade-up">
+        <div class="quest__tag">ACHIEVEMENT</div>
+        <h3>English Speaking Contest — Winner</h3>
+        <p>Represented her high school in an English speaking contest and took first place.</p>
+      </div>
+      <div class="quest fade-up quest--boss">
+        <div class="quest__tag quest__tag--boss">BOSS ROUND CLEARED</div>
+        <h3>Green Campus Conference (GCC) — Multiple Awards</h3>
+        <p>Led her Green Campus Initiative team to the annual GCC to represent DUT — and came back with multiple awards.</p>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- GUILDS / LEADERSHIP -->
+  <section class="section section--alt" id="guilds">
+    <p class="eyebrow center">Guilds &amp; Parties</p>
+    <h2 class="section__title center">Leadership Roles</h2>
+    <div class="guild-grid">
+      <div class="guild-card guild-card--pink fade-up">
+        <div class="guild-card__rank">GUILD MASTER</div>
+        <h3>Green Campus Initiative — DUT</h3>
+        <p>Chairperson and leader of GCI at DUT, driving campus sustainability initiatives and representing the team at national level, including the award-winning trip to the GCC.</p>
+      </div>
+      <div class="guild-card guild-card--blue fade-up">
+        <div class="guild-card__rank">ONE OF THE FIRST MEMBERS</div>
+        <h3>Innobiz DUT Tech Club</h3>
+        <p>One of the founding members of DUT's newly formed tech club — building the community from the ground up.</p>
+      </div>
+      <div class="guild-card fade-up">
+        <div class="guild-card__rank">PARTY MEMBER</div>
+        <h3>Class Representative</h3>
+        <p>Served as class representative for a semester, advocating for her classmates before stepping back.</p>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- CONTACT -->
+  <section class="section section--cta" id="contact">
+    <div class="cta-box fade-up">
+      <p class="eyebrow center">New Quest Available</p>
+      <h2 class="section__title center">Let's Work Together</h2>
+      <p class="cta-box__text">Open to work opportunities, collaborations, and connecting with fellow builders. Reach out below — always happy to hear about the next quest.</p>
+ 
+      <div class="contact-grid">
+        <a class="contact-chip" href="tel:0631289274">
+          <span class="contact-chip__label">Phone</span>
+          <span class="contact-chip__value">063 128 9274</span>
+        </a>
+        <a class="contact-chip" href="mailto:vusananimudau@gmail.com">
+          <span class="contact-chip__label">Email</span>
+          <span class="contact-chip__value">vusananimudau@gmail.com</span>
+        </a>
+        <a class="contact-chip" href="mailto:25066419@dut4life.ac.za">
+          <span class="contact-chip__label">School Email</span>
+          <span class="contact-chip__value">25066419@dut4life.ac.za</span>
+        </a>
+      </div>
+ 
+      <div class="cta-box__links">
+        <a class="iconlink iconlink--solid" href="https://www.linkedin.com/in/vusananimudau" target="_blank" rel="noopener">Connect on LinkedIn</a>
+        <a class="iconlink" href="https://www.instagram.com/na_ledi.mudau" target="_blank" rel="noopener">Follow on Instagram</a>
+      </div>
+    </div>
+  </section>
+ 
+</main>
+ 
+<footer class="footer">
+  <p>Built by Naledi Mudau · © <span id="year"></span> · Player still levelling up</p>
+</footer>
+ 
 <script src="script.js"></script>
 </body>
 </html>
